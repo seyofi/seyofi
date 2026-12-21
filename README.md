@@ -48,6 +48,16 @@ More concepts: [Lujain & Bahaa](https://github.com/seyofi/seyofi-womens-launch-k
 
 Both are source-available under PolyForm Shield 1.0.0 (free to use, not to resell as a competing product).
 
+## AI agent skills
+
+Ready-made skills I publish on the [Agensi](https://www.agensi.io/creators/hussam-seyofi) marketplace for AI coding agents such as Claude Code, Codex and Cursor. All free.
+
+| Skill | What it does | |
+|---|---|---|
+| **Gulf Business Bilingual Chatbot** | Adds an Arabic and English chatbot to any website. It answers from the business's own facts, knows opening hours in Riyadh time and sends a ready booking to WhatsApp. No API key, server or monthly fee. | [Open on Agensi](https://www.agensi.io/skills/gulf-business-bilingual-chatbot-arabic-english) |
+| **ZATCA Invoice Checker** | Checks Saudi e-invoices, credit notes and QR codes offline against more than 60 ZATCA rules, and explains every error in Arabic and English with the fix. | [Open on Agensi](https://www.agensi.io/skills/zatca-invoice-checker-saudi-e-invoicing-arabic-english) |
+| **Odoo ZATCA Readiness Audit** | Audits an Odoo 16 to 20 database, read-only, for Saudi e-invoicing: company data, national address, taxes, customers and invoice QR codes. | Coming soon |
+
 ## How I build
 
 - **Web:** HTML, CSS, JavaScript, TypeScript, React, Next.js, WordPress themes and plugins
@@ -58,7 +68,7 @@ Both are source-available under PolyForm Shield 1.0.0 (free to use, not to resel
 
 ## بالعربية
 
-أبني للشركات ثلاثة أشياء: **مواقع** بالعربية والإنجليزية، و**أتمتة** للأعمال المتكررة، و**روبوتات محادثة** بالذكاء الاصطناعي ترد على العملاء. من أعمالي المنشورة: مواقع نموذجية لقطاعات مختلفة (نماذج تصورية وليست لعملاء)، و**ميزان** لقراءة عروض الموردين ومقارنتها، و**دفتر** للنماذج الإدارية. متاح للعمل الحر في جميع مناطق المملكة.
+أبني للشركات ثلاثة أشياء: **مواقع** بالعربية والإنجليزية، و**أتمتة** للأعمال المتكررة، و**روبوتات محادثة** بالذكاء الاصطناعي ترد على العملاء. من أعمالي المنشورة: مواقع نموذجية لقطاعات مختلفة (نماذج تصورية وليست لعملاء)، و**ميزان** لقراءة عروض الموردين ومقارنتها، و**دفتر** للنماذج الإدارية. وأنشر على منصة Agensi مهارات مجانية لوكلاء الذكاء الاصطناعي: **شات بوت عربي وإنجليزي** لمواقع الشركات يرسل الحجز على واتساب، و**فاحص فواتير ZATCA** للفوترة الإلكترونية السعودية، و**فحص جاهزية Odoo** للفوترة (قريبًا). متاح للعمل الحر في جميع مناطق المملكة.
 
 ---
 
