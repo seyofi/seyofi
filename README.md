@@ -20,6 +20,7 @@ I help companies in Saudi Arabia get online and work faster: bilingual **Arabic 
 | **Websites** | Company sites, landing pages, online stores and WordPress themes, mobile first, with 3D and motion where it helps. Examples below. |
 | **Business automation** | Tools that cut manual work: reading supplier quotations and comparing them, numbered forms with PDF / Word / Excel export, approval reports. See Mizan and Daftar below. |
 | **AI chatbots** | Assistants for your website or WhatsApp that answer customer questions from your own information and pass leads to your team. Example: the Arabic / English assistant on [Ofuq](https://github.com/seyofi/seyofi-ofuq-consulting), which answers from the site content and takes quote requests, with an optional Claude-powered mode. |
+| **AI agents** | Agents that do a specific job end to end, not just answer questions: track deadlines, check data against rules, and summarize the result. See Yaqeen below. |
 
 <!-- OPTIONAL, needs Hussam's decision (true by his own account, but there is no public Odoo repository yet):
 I also build custom Odoo modules and AI automations for business workflows.
@@ -48,6 +49,12 @@ More concepts: [Lujain & Bahaa](https://github.com/seyofi/seyofi-womens-launch-k
 
 Both are source-available under PolyForm Shield 1.0.0 (free to use, not to resell as a competing product).
 
+## AI agents
+
+| | |
+|---|---|
+| <a href="https://github.com/seyofi/yaqeen"><img src="https://raw.githubusercontent.com/seyofi/yaqeen/master/docs/img/dashboard.jpg" width="380" alt="Yaqeen compliance dashboard"></a> | **[Yaqeen · يقين](https://github.com/seyofi/yaqeen)**<br>Trust and regulatory-compliance agent for Saudi beauty salons: tracks municipal/SFDA license expiry, screens product ingredients against banned/restricted substances, estimates Saudization status, and gives the salon a public trust badge to show customers. Bilingual Arabic/English. MVP demo with one fictional salon, not yet a live client product — built to show the concept, with every government-integration gap disclosed on the page itself rather than faked.<br>[Live demo](https://yaqeen-teal-theta.vercel.app) · [Source](https://github.com/seyofi/yaqeen) |
+
 ## AI agent skills
 
 Ready-made skills I publish on the [Agensi](https://www.agensi.io/creators/hussam-seyofi) marketplace for AI coding agents such as Claude Code, Codex and Cursor. All free.
@@ -68,7 +75,7 @@ Ready-made skills I publish on the [Agensi](https://www.agensi.io/creators/hussa
 
 ## بالعربية
 
-أبني للشركات ثلاثة أشياء: **مواقع** بالعربية والإنجليزية، و**أتمتة** للأعمال المتكررة، و**روبوتات محادثة** بالذكاء الاصطناعي ترد على العملاء. من أعمالي المنشورة: مواقع نموذجية لقطاعات مختلفة (نماذج تصورية وليست لعملاء)، و**ميزان** لقراءة عروض الموردين ومقارنتها، و**دفتر** للنماذج الإدارية. وأنشر على منصة Agensi مهارات مجانية لوكلاء الذكاء الاصطناعي: **شات بوت عربي وإنجليزي** لمواقع الشركات يرسل الحجز على واتساب، و**فاحص فواتير ZATCA** للفوترة الإلكترونية السعودية، و**فحص جاهزية Odoo** للفوترة (قريبًا). متاح للعمل الحر في جميع مناطق المملكة.
+أبني للشركات أربعة أشياء: **مواقع** بالعربية والإنجليزية، و**أتمتة** للأعمال المتكررة، و**روبوتات محادثة** بالذكاء الاصطناعي ترد على العملاء، و**وكلاء ذكاء اصطناعي** ينجزون مهمة كاملة لا مجرد الرد. من أعمالي المنشورة: مواقع نموذجية لقطاعات مختلفة (نماذج تصورية وليست لعملاء)، و**ميزان** لقراءة عروض الموردين ومقارنتها، و**دفتر** للنماذج الإدارية، و**يقين** وكيل الثقة والامتثال التنظيمي لصالونات التجميل. وأنشر على منصة Agensi مهارات مجانية لوكلاء الذكاء الاصطناعي: **شات بوت عربي وإنجليزي** لمواقع الشركات يرسل الحجز على واتساب، و**فاحص فواتير ZATCA** للفوترة الإلكترونية السعودية، و**فحص جاهزية Odoo** للفوترة (قريبًا). متاح للعمل الحر في جميع مناطق المملكة.
 
 ---
 
