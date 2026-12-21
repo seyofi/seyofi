@@ -1,10 +1,3 @@
-<!--
-DRAFT for the special repository  seyofi/seyofi  (public, README.md in the root).
-Nothing here is published yet. Prepared 2026-12-19.
-Every link below points to a repository that exists and is public today.
-Images are loaded from files that already exist in seyofi/seyofi-intelligent-core, seyofi/mizan and seyofi/daftar.
--->
-
 # Hussam Seyofi
 
 ### Websites · Business automation · AI chatbots for companies
